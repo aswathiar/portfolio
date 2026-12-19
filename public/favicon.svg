@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect width="48" height="48" rx="12" fill="#121417"/>
+  <rect x="2" y="2" width="44" height="44" rx="11" fill="none" stroke="#14b8a6" stroke-width="2.5"/>
+  <text x="24" y="31" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#e5e7eb">AR</text>
+</svg>
